@@ -22,8 +22,8 @@ Convergence studies for the Blasius solver (`python os_blasius.py`): the Tollmie
 
 | | |
 |---|---|
-| ![Poiseuille spectrum](figures/poiseuille_spectrum.png) | ![Poiseuille neutral curve](figures/poiseuille_neutral_curve.png) |
-| ![Blasius neutral curve](figures/blasius_neutral_curve.png) | |
+| ![Poiseuille spectrum](poiseuille_spectrum.png) | ![Poiseuille neutral curve](figures/poiseuille_neutral_curve.png) |
+| ![Blasius neutral curve](blasius_neutral_curve.png) | |
 
 ## Usage
 
